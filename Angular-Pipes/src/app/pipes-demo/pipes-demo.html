@@ -1,0 +1,85 @@
+<div class="dashboard-container">
+  <header class="animate-in">
+    <h1>✨ Pro Angular Pipe Gallery</h1>
+    <p class="subtitle">Advanced Data Transformation & Interactive Styling</p>
+  </header>
+
+  <div class="grid">
+    <section class="card animate-step" (click)="onCardClick($event)">
+      <div class="card-glow"></div>
+      <h3>📅 Date Pipes</h3>
+      <div class="row"><span class="label">Full:</span><span class="value accent">{{presentDate | date:'fullDate' | uppercase}}</span></div>
+      <p class="desc"><strong>DatePipe:</strong> Formats dates into strings.</p>
+    </section>
+
+    <section class="card animate-step" (click)="onCardClick($event)">
+      <div class="card-glow"></div>
+      <h3>⏰ Async Pipes</h3>
+      <div class="clock-display">{{ time$ | async | date:'mediumTime' }}</div>
+      <p class="desc"><strong>AsyncPipe:</strong> Handles real-time observable streams.</p>
+    </section>
+
+    <section class="card animate-step" (click)="onCardClick($event)">
+      <div class="card-glow"></div>
+      <h3>💰 Currency Pipes</h3>
+      <div class="row"><span class="label">USD:</span><span class="value price">{{ price | currency:'USD' }}</span></div>
+      <p class="desc"><strong>CurrencyPipe:</strong> Formats numbers with symbols.</p>
+    </section>
+
+    <section class="card animate-step" (click)="onCardClick($event)">
+      <div class="card-glow"></div>
+      <h3>🔢 Precision Decimal</h3>
+      <div class="row">
+        <span class="label">PI (5.5-5):</span>
+        <span class="value accent">{{ piValue | number:'5.5-5' }}</span>
+      </div>
+      <p class="desc"><strong>DecimalPipe:</strong> Uses <code>'5.5-5'</code> to force 5 integer digits (padding with zeros) and exactly 5 decimal places.</p>
+    </section>
+
+    <section class="card animate-step" (click)="onCardClick($event)">
+      <div class="card-glow"></div>
+      <h3>🍕 Array Slicing</h3>
+      <div class="row">
+        <span class="label">Fruits (1-4):</span>
+        <span class="value badge">{{ fruitArray | slice:1:4 }}</span>
+      </div>
+      <p class="desc"><strong>SlicePipe:</strong> Can be applied to arrays to create a new array containing a subset of the original elements.</p>
+    </section>
+
+    <section class="card animate-step" (click)="onCardClick($event)">
+      <div class="card-glow"></div>
+      <h3>🔠 Title Case</h3>
+      <div class="row">
+        <span class="value highlight">{{ welcomeMessage | titlecase }}</span>
+      </div>
+      <p class="desc"><strong>TitleCasePipe:</strong> Capitalizes the first letter of each word and transforms the rest to lowercase.</p>
+    </section>
+
+    <section class="card animate-step" (click)="onCardClick($event)">
+      <div class="card-glow"></div>
+      <h3>🔠 UpperCase Pipe</h3>
+      <div class="row">
+        <span class="label">Input:</span>
+        <span class="value">{{ textTransformSample }}</span>
+      </div>
+      <div class="row">
+        <span class="label">Output:</span>
+        <span class="value accent">{{ textTransformSample | uppercase }}</span>
+      </div>
+      <p class="desc"><strong>UpperCasePipe:</strong> Transforms all characters in a string to uppercase letters.</p>
+    </section>
+
+    <section class="card animate-step" (click)="onCardClick($event)">
+      <div class="card-glow"></div>
+      <h3>🔡 LowerCase Pipe</h3>
+      <div class="row">
+        <span class="label">Input:</span>
+        <span class="value">{{ textTransformSample }}</span>
+      </div>
+      <div class="row">
+        <span class="label">Output:</span>
+        <span class="value highlight">{{ textTransformSample | lowercase }}</span>
+      </div>
+      <p class="desc"><strong>LowerCasePipe:</strong> Transforms all characters in a string to lowercase letters.</p>
+    </section>
+  </div> </div>
